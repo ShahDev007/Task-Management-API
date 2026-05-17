@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TaskManagement.API</name>
+    </assembly>
+    <members>
+        <member name="M:TaskManagement.API.Controllers.AuthController.Register(TaskManagement.Application.DTOs.Auth.RegisterDto)">
+            <summary>Register a new user account.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.AuthController.Login(TaskManagement.Application.DTOs.Auth.LoginDto)">
+            <summary>Authenticate and receive a JWT token.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.GetAll">
+            <summary>Get all tasks. Admins see all; Users see only their own.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.GetById(System.Int32)">
+            <summary>Get a task by ID.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.Create(TaskManagement.Application.DTOs.Tasks.CreateTaskDto)">
+            <summary>Create a new task.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.Update(System.Int32,TaskManagement.Application.DTOs.Tasks.UpdateTaskDto)">
+            <summary>Update an existing task.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.Delete(System.Int32)">
+            <summary>Delete a task. Admins can delete any task; Users only their own.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.GetByStatus(TaskManagement.Domain.Enums.TaskStatus)">
+            <summary>Filter tasks by status.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.GetByPriority(TaskManagement.Domain.Enums.TaskPriority)">
+            <summary>Filter tasks by priority.</summary>
+        </member>
+        <member name="M:TaskManagement.API.Controllers.TasksController.GetAllAdmin">
+            <summary>Admin-only: view all tasks across all users.</summary>
+        </member>
+    </members>
+</doc>

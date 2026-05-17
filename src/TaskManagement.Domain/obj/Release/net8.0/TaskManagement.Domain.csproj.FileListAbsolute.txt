@@ -1,0 +1,11 @@
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\bin\Release\net8.0\TaskManagement.Domain.deps.json
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\bin\Release\net8.0\TaskManagement.Domain.dll
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\bin\Release\net8.0\TaskManagement.Domain.pdb
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\TaskManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\TaskManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\TaskManagement.Domain.AssemblyInfo.cs
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\TaskManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\TaskManagement.Domain.dll
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\refint\TaskManagement.Domain.dll
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\TaskManagement.Domain.pdb
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Domain\obj\Release\net8.0\ref\TaskManagement.Domain.dll

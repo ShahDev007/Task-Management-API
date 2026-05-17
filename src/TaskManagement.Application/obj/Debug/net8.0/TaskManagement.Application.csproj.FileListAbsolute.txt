@@ -1,0 +1,15 @@
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.csproj.AssemblyReference.cache
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.AssemblyInfoInputs.cache
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.AssemblyInfo.cs
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.deps.json
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.dll
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.pdb
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Domain.dll
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Domain.pdb
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskMana.B5C26166.Up2Date
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.dll
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\refint\TaskManagement.Application.dll
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.pdb
+C:\Users\devsh\Projects\Task Management API\src\TaskManagement.Application\obj\Debug\net8.0\ref\TaskManagement.Application.dll
